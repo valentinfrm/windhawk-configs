@@ -1,0 +1,133 @@
+# used in textual mode for Windows 11 Taskbar Styler
+
+theme: ''
+styleConstants:
+  - ''
+controlStyles:
+  - target: Taskbar.ExperienceToggleButton#LaunchListButton[AutomationProperties.AutomationId=StartButton]
+    styles:
+      - Visibility=Collapsed
+  - target: Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid > Rectangle#BackgroundFill
+    styles:
+      - Fill:=Transparent
+  - target: Rectangle#BackgroundStroke
+    styles:
+      - Fill=Transparent
+  - target: Taskbar.TaskListButtonPanel@CommonStates > Border#BackgroundElement
+    styles:
+      - Background=Transparent
+      - BorderThickness=0
+  - target: Grid#SystemTrayFrameGrid
+    styles:
+      - Background=Transparent
+  - target: Rectangle#RunningIndicator
+    styles:
+      - Fill=Transparent
+  - target: Taskbar.TaskListLabeledButtonPanel > TextBlock#LabelControl
+    styles:
+      - Margin=8,0,0,0
+      - Foreground=White
+  - target: Taskbar.SearchBoxButton
+    styles:
+      - Padding=8
+      - Margin=4,0,4,0
+  - target: TextBlock#SearchBoxTextBlock
+    styles:
+      - FontSize=12
+  - target: SystemTray.AdaptiveTextBlock
+    styles:
+      - Foreground=#8B0000
+  - target: Taskbar.TaskListButton#TaskListButton[AutomationProperties.Name=Copilot] > Taskbar.TaskListLabeledButtonPanel#IconPanel > Border#BackgroundElement
+    styles:
+      - Background=Transparent
+  - target: SystemTray.NotifyIconView > Grid > Border#BackgroundBorder
+    styles:
+      - Margin=0,3,0,3
+      - Background=Transparent
+  - target: Taskbar.AugmentedEntryPointButton#AugmentedEntryPointButton > Taskbar.TaskListButtonPanel#ExperienceToggleButtonRootPanel > Border#BackgroundElement@CommonStates
+    styles:
+      - Background=Transparent
+      - Margin=0,1,0,1
+  - target: TextBlock#TimeInnerTextBlock
+    styles:
+    - Foreground=#8B0000
+  - target: TextBlock#DateInnerTextBlock
+    styles:
+      - Foreground=#8B0000
+  - target: Border#BackgroundElement
+    styles:
+      - BorderThickness=0
+      - Background=Transparent
+  - target: Taskbar.TaskListLabeledButtonPanel@RunningIndicatorStates > Border#BackgroundElement
+    styles:
+      - Background=Transparent
+  - target: Rectangle#ShowDesktopPipe
+    styles:
+      - Width=12
+      - Height=38
+      - Margin=-6,0,0,0
+      - Fill=Transparent
+  - target: SystemTray.Stack#ShowDesktopStack
+    styles:
+      - Width=12
+  - target: Taskbar.TaskListButtonPanel
+    styles:
+      - Margin=-3,0,0,0
+  - target: Grid#OverflowRootGrid > Border
+    styles:
+      - Background=Transparent
+      - BorderBrush=Transparent
+  - target: Taskbar.TaskItemThumbnailView > Grid > Border
+    styles:
+      - Background=Transparent
+      - BorderThickness=0
+  - target: Border#ProgressBarRoot > Border > Grid > Rectangle
+    styles:
+      - Fill=Transparent
+  - target: Border#ProgressBarRoot > Border > Grid > Rectangle#ProgressBarTrack
+    styles:
+      - Fill=Transparent
+  - target: Taskbar.TaskListLabeledButtonPanel@CommonStates > Border#BackgroundElement
+    styles:
+      - BorderThickness=0
+      - Background=Transparent
+  - target: ToolTip
+    styles:
+      - Background=Transparent
+      - Foreground=White
+  - target: Taskbar.TaskListLabeledButtonPanel@CommonStates > Border#MultiWindowElement
+    styles:
+      - Background=Transparent
+      - BorderThickness=0
+  - target: Taskbar.SearchBoxButton > Taskbar.TaskListButtonPanel@CommonStates > Border#BackgroundElement
+    styles:
+      - Background=Transparent
+  - target: Taskbar.OverflowToggleButton
+    styles:
+      - Margin=8,0,8,0
+      - Background=Transparent
+  - target: Rectangle#RightOverflowButtonDivider
+    styles:
+      - Fill=Transparent
+      - Margin=8,4,-8,4
+  - target: Taskbar.OverflowToggleButton > Taskbar.TaskListButtonPanel@CommonStates > Border
+    styles:
+      - Background=Transparent
+  - target: Taskbar.TaskListLabeledButtonPanel
+    styles:
+      - Margin=0
+  - target: SearchUx.SearchUI.SearchIconButton > SearchUx.SearchUI.SearchButtonRootGrid@CommonStates > Border#BackgroundElement
+    styles:
+      - Background=Transparent
+  - target: SearchUx.SearchUI.SearchButtonRootGrid
+    styles:
+      - Margin=0,0,3,0
+  - target: SearchUx.SearchUI.SearchButtonRootGrid > Border#BackgroundElement
+    styles:
+      - Background=Transparent
+  - target: Border#SearchPillBackgroundElement
+    styles:
+      - BorderThickness=0
+themeResourceVariables:
+  - ''
+xamlDiagnosticsHandling: ''
